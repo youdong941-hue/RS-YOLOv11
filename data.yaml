@@ -1,0 +1,9 @@
+train: /root/ultralytics-main-RDD/RDD2022/train/images
+val: /root/ultralytics-main-RDD/RDD2022/val/images
+
+# Classes
+names:
+  0: D00
+  1: D10
+  2: D20
+  3: D40
